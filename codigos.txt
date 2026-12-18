@@ -1,0 +1,6 @@
+Sistema-Academico/
+├── README.md
+├── app.py
+├── requirements.txt
+└── templates/
+    └── index.html
